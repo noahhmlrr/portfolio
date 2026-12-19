@@ -56,80 +56,52 @@
 </nav>
 
     <main>
-
       <form>
-  <div class="mb-3">
-    <label for="email" class="form-label">Adresse email</label>
-    <input type="email" class="form-control" id="email" placeholder="nom@exemple.com">
-  </div>
-  <div class="mb-3">
-    <label for="message" class="form-label">Message</label>
-    <textarea class="form-control" id="message" rows="3"></textarea>
-  </div>
-  <button type="submit" class="btn btn-primary">Envoyer</button>
-</form>
-      <form>
-        <label class="form-label" for="prenom">Prénom :</label><br />
+        <label for="prenom">Prénom :</label><br />
         <input type="text" id="prenom" name="prenom" required /><br /><br />
 
         <label for="nom">Nom :</label><br />
         <input type="text" id="nom" name="nom" required /><br /><br />
 
         <label for="email">Email :</label><br />
-        <input type="email" id="email" name="email" /><br /><br />
+        <input type="email" id="email" name="email" placeholder="nom@exemple.com" required /><br /><br />
 
-        <label>vous me contactez pour :</label><br />
-        <input type="checkbox" id="formation" name="formation" /><label
-          for="formation"
-          >une formation</label
-        ><br />
-        <input
-          type="checkbox"
-          id="consultation"
-          name="consultation"
-          required
-        /><label for="consultation">une consultation</label><br />
-        <input type="checkbox" id="formation" name="formation" /><label
-          for="formation"
-          >une formation</label
-        ><br />
+        <label>Vous me contactez pour :</label><br />
+        <input type="radio" id="formation" name="contact-pour" value="formation" required />
+        <label for="formation">une formation</label><br />
+        <input type="radio" id="consultation" name="contact-pour" value="consultation" />
+        <label for="consultation">une consultation</label><br /><br />
 
-        <label>vous me contactez pour :</label><br />
-        <input type="radio" id="formation" name="formation" /><label
-          for="formation"
-          >une formation</label
-        ><br />
-        <input
-          type="radio"
-          id="consultation"
-          name="consultation"
-          required
-        /><label for="consultation">une consultation</label><br />
-        <input type="radio" id="formation" name="formation" /><label
-          for="formation"
-          >une formation</label
-        ><br />
-
-        <label for="sujet">selectionez votre département :</label><br />
+        <label for="arrondissement">Sélectionnez votre département :</label><br />
         <select id="arrondissement" name="arrondissement" required>
           <option value="">--Veuillez choisir une option--</option>
-          <option value="1">1e arrondissement</option>
+          <option value="1">1er arrondissement</option>
           <option value="2">2e arrondissement</option>
-          <option value="3">3e arrondissement</option></select
-        ><br /><br />
+          <option value="3">3e arrondissement</option>
+          <option value="4">4e arrondissement</option>
+          <option value="5">5e arrondissement</option>
+          <option value="6">6e arrondissement</option>
+          <option value="7">7e arrondissement</option>
+          <option value="8">8e arrondissement</option>
+          <option value="9">9e arrondissement</option>
+          <option value="10">10e arrondissement</option>
+          <option value="11">11e arrondissement</option>
+          <option value="12">12e arrondissement</option>
+          <option value="13">13e arrondissement</option>
+          <option value="14">14e arrondissement</option>
+          <option value="15">15e arrondissement</option>
+          <option value="16">16e arrondissement</option>
+          <option value="17">17e arrondissement</option>
+          <option value="18">18e arrondissement</option>
+          <option value="19">19e arrondissement</option>
+          <option value="20">20e arrondissement</option>
+        </select><br /><br />
 
         <label for="age">Âge :</label><br />
         <input type="number" id="age" name="age" min="0" /><br /><br />
 
         <label for="message">Message :</label><br />
-        <textarea
-          id="message"
-          name="message"
-          rows="5"
-          cols="30"
-          required
-        ></textarea
-        ><br /><br />
+        <textarea id="message" name="message" rows="5" cols="30" required></textarea><br /><br />
 
         <input type="submit" value="Envoyer" />
       </form>
